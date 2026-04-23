@@ -1,6 +1,6 @@
 # BÁO CÁO THỰC HÀNH LAB 16
 
-* **Sinh viên thực hiện:** Nguyễn Thị Hương Giang
+* **Sinh viên thực hiện:** Hoàng Đức Hưng
 * **Ngày thực hiện:** 23/04/2026
 
 ---
